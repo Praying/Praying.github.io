@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="432" height="540" viewBox="0 0 432 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="runners-title runners-desc" id="runners-root">
+  <title id="runners-title">回测怎样选择执行器</title>
+  <desc id="runners-desc">显式指定镜像或缺少 lean-root 时进入 Docker，其余回测走原生路径并检查 Docker 专属选项。</desc>
+  <defs>
+      <style>#runners-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #runners-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #runners-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#runners-root .diagram-container { overflow-x: visible; }
+}
+      #runners-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #runners-root .headline { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #runners-root .name { font-size: 16px; font-weight: 600; }
+      #runners-root .code, #runners-root .folio { font-family: 'Geist Mono', Menlo, Consolas, monospace; font-size: 12px; fill: #6b5636; }
+      #runners-root .folio { letter-spacing: 0.08em; font-size: 11px; }
+      #runners-root .caption { font-size: 13px; fill: #6b5636; font-weight: 500; }
+      #runners-root .foot { font-size: 13px; fill: #6b5636; }
+      #runners-root .accent { fill: #9e3325; }</style>
+    <marker id="runners-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+    <marker id="runners-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+    <marker id="runners-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5ecd7" rx="8"/>
+  <text x="40" y="44" class="headline" text-anchor="start">回测怎样选择执行器</text>
+  <text x="392" y="43" class="folio" text-anchor="end">LEAN CLI   /   03</text>
+  <line x1="40" y1="60" x2="392" y2="60" stroke="#c6b590"/>
+  <path d="M120 132 V164" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#runners-arrow)"/>
+  <path d="M204 208 H264" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#runners-arrow)"/>
+  <rect x="222" y="180" width="24" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="234" y="194" class="caption" text-anchor="middle">是</text>
+  <path d="M120 252 V284" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#runners-arrow)"/>
+  <rect x="128" y="258" width="24" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="140" y="272" class="caption" text-anchor="middle">否</text>
+  <path d="M204 328 H320 Q328 328 328 320 V240" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#runners-arrow)"/>
+  <rect x="250" y="300" width="24" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="262" y="314" class="caption" text-anchor="middle">否</text>
+  <path d="M120 372 V404" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#runners-arrow)"/>
+  <rect x="128" y="378" width="24" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="140" y="392" class="caption" text-anchor="middle">是</text>
+  <g>
+  <rect x="40" y="84" width="160" height="48" rx="20" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="113" class="name" text-anchor="middle">lean backtest</text>
+  </g>
+  <polygon points="120,164 204,208 120,252 36,208" fill="#f1dcca" stroke="#9e3325" stroke-width="1.5"/>
+  <text x="120" y="213" class="name" text-anchor="middle">传了 --image？</text>
+  <polygon points="120,284 204,328 120,372 36,328" fill="#fcf7ea" stroke="#6b5636" stroke-width="1.5"/>
+  <text x="120" y="333" class="name" text-anchor="middle">有 lean-root？</text>
+  <g>
+  <rect x="264" y="176" width="128" height="64" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="328" y="205" class="name" text-anchor="middle">Docker</text>
+  <text x="328" y="225" class="code" text-anchor="middle">LeanRunner</text>
+  </g>
+  <g>
+  <rect x="40" y="404" width="160" height="48" rx="20" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="433" class="name" text-anchor="middle">NativeRunner</text>
+  </g>
+  <line x1="40" y1="480" x2="392" y2="480" stroke="#c6b590"/>
+  <text x="216" y="510" class="foot" text-anchor="middle">原生模式遇到 --detach 或 --update 会报错。</text>
+      </svg>

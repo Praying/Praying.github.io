@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="432" height="484" viewBox="0 0 432 484" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="data-title data-desc" id="data-root">
+  <title id="data-title">一份行情如何落盘</title>
+  <desc id="data-desc">CLI 从内置模块生成选项，用券商的下载规格校验历史请求，再由 Docker 中的下载器写入工作区。</desc>
+  <defs>
+      <style>#data-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #data-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #data-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#data-root .diagram-container { overflow-x: visible; }
+}
+      #data-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #data-root .headline { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #data-root .name { font-size: 16px; font-weight: 600; }
+      #data-root .code, #data-root .folio { font-family: 'Geist Mono', Menlo, Consolas, monospace; font-size: 12px; fill: #6b5636; }
+      #data-root .folio { letter-spacing: 0.08em; font-size: 11px; }
+      #data-root .caption { font-size: 13px; fill: #6b5636; font-weight: 500; }
+      #data-root .foot { font-size: 13px; fill: #6b5636; }
+      #data-root .accent { fill: #9e3325; }</style>
+    <marker id="data-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+    <marker id="data-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+    <marker id="data-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5ecd7" rx="8"/>
+  <text x="40" y="44" class="headline" text-anchor="start">一份行情如何落盘</text>
+  <text x="392" y="43" class="folio" text-anchor="end">LEAN CLI   /   04</text>
+  <line x1="40" y1="60" x2="392" y2="60" stroke="#c6b590"/>
+  <path d="M120 144 V176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#data-arrow)"/>
+  <path d="M312 144 V176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#data-arrow)"/>
+  <path d="M200 206 H232" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#data-arrow)"/>
+  <path d="M312 236 V268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#data-arrow)"/>
+  <path d="M232 298 H200" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#data-arrow)"/>
+  <path d="M120 328 V360" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#data-arrow)"/>
+  <g>
+  <rect x="40" y="84" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="111" class="name" text-anchor="middle">模块定义</text>
+  <text x="120" y="131" class="code" text-anchor="middle">providers.json</text>
+  </g>
+  <g>
+  <rect x="232" y="84" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="312" y="111" class="name" text-anchor="middle">供应商规格</text>
+  <text x="312" y="131" class="code" text-anchor="middle">bybit.json</text>
+  </g>
+  <g>
+  <rect x="40" y="176" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="203" class="name" text-anchor="middle">生成选项</text>
+  <text x="120" y="223" class="code" text-anchor="middle">Click</text>
+  </g>
+  <g>
+  <rect x="232" y="176" width="160" height="60" rx="6" fill="#f1dcca" stroke="#9e3325" stroke-width="1.6"/>
+  <text x="312" y="203" class="name accent" text-anchor="middle">校验请求</text>
+  <text x="312" y="223" class="code" text-anchor="middle">data download</text>
+  </g>
+  <g>
+  <rect x="232" y="268" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="312" y="295" class="name" text-anchor="middle">容器内下载器</text>
+  <text x="312" y="315" class="code" text-anchor="middle">Docker</text>
+  </g>
+  <g>
+  <rect x="40" y="268" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="295" class="name" text-anchor="middle">历史行情归档</text>
+  <text x="120" y="315" class="code" text-anchor="middle">data/</text>
+  </g>
+  <g>
+  <rect x="40" y="360" width="160" height="48" rx="20" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="389" class="name" text-anchor="middle">本地回测</text>
+  </g>
+  <line x1="40" y1="424" x2="392" y2="424" stroke="#c6b590"/>
+  <text x="216" y="454" class="foot" text-anchor="middle">下载器和本地回测通过工作区的 data/ 共享行情。</text>
+      </svg>

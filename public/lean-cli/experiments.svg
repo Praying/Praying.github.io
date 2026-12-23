@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="432" height="488" viewBox="0 0 432 488" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="experiments-title experiments-desc" id="experiments-root">
+  <title id="experiments-title">三组参数的结果归属</title>
+  <desc id="experiments-desc">优化任务用同一个策略模板运行三个仓位，以子回测的 ID 关联参数和完整结果。</desc>
+  <defs>
+      <style>#experiments-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #experiments-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #experiments-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#experiments-root .diagram-container { overflow-x: visible; }
+}
+      #experiments-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #experiments-root .headline { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #experiments-root .name { font-size: 16px; font-weight: 600; }
+      #experiments-root .code, #experiments-root .folio { font-family: 'Geist Mono', Menlo, Consolas, monospace; font-size: 12px; fill: #6b5636; }
+      #experiments-root .folio { letter-spacing: 0.08em; font-size: 11px; }
+      #experiments-root .caption { font-size: 13px; fill: #6b5636; font-weight: 500; }
+      #experiments-root .foot { font-size: 13px; fill: #6b5636; }
+      #experiments-root .accent { fill: #9e3325; }</style>
+    <marker id="experiments-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+    <marker id="experiments-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+    <marker id="experiments-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5ecd7" rx="8"/>
+  <text x="40" y="44" class="headline" text-anchor="start">三组参数的结果归属</text>
+  <text x="392" y="43" class="folio" text-anchor="end">LEAN CLI   /   05</text>
+  <line x1="40" y1="60" x2="392" y2="60" stroke="#c6b590"/>
+  <path d="M120 144 V180" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <path d="M312 144 V180" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <path d="M128 240 V252 Q128 260 120 260 H96 Q88 260 88 268 V280" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <path d="M216 240 V280" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <path d="M304 240 V252 Q304 260 312 260 H336 Q344 260 344 268 V280" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <path d="M88 332 V364" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <path d="M216 332 V364" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <path d="M344 332 V364" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#experiments-arrow)"/>
+  <g>
+  <rect x="40" y="84" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="111" class="name" text-anchor="middle">搜索范围</text>
+  <text x="120" y="131" class="code" text-anchor="middle">0.25 .. 0.75</text>
+  </g>
+  <g>
+  <rect x="232" y="84" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="312" y="111" class="name" text-anchor="middle">子回测模板</text>
+  <text x="312" y="131" class="code" text-anchor="middle">Harbor/main.py</text>
+  </g>
+  <g>
+  <rect x="40" y="180" width="352" height="60" rx="6" fill="#f1dcca" stroke="#9e3325" stroke-width="1.6"/>
+  <text x="216" y="207" class="name accent" text-anchor="middle">网格搜索 · 最多并发两组</text>
+  <text x="216" y="227" class="code" text-anchor="middle">Grid Search  /  step = 0.25</text>
+  </g>
+  <g>
+  <rect x="40" y="280" width="96" height="52" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="88" y="303" class="name" text-anchor="middle">25%</text>
+  <text x="88" y="323" class="code" text-anchor="middle">ID A</text>
+  </g>
+  <g>
+  <rect x="40" y="364" width="96" height="48" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="88" y="393" class="name" text-anchor="middle">A/A.json</text>
+  </g>
+  <g>
+  <rect x="168" y="280" width="96" height="52" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="216" y="303" class="name" text-anchor="middle">50%</text>
+  <text x="216" y="323" class="code" text-anchor="middle">ID B</text>
+  </g>
+  <g>
+  <rect x="168" y="364" width="96" height="48" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="216" y="393" class="name" text-anchor="middle">B/B.json</text>
+  </g>
+  <g>
+  <rect x="296" y="280" width="96" height="52" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="344" y="303" class="name" text-anchor="middle">75%</text>
+  <text x="344" y="323" class="code" text-anchor="middle">ID C</text>
+  </g>
+  <g>
+  <rect x="296" y="364" width="96" height="48" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="344" y="393" class="name" text-anchor="middle">C/C.json</text>
+  </g>
+  <line x1="40" y1="428" x2="392" y2="428" stroke="#c6b590"/>
+  <text x="216" y="458" class="foot" text-anchor="middle">三组参数共用策略代码，每组各有回测 ID。</text>
+      </svg>

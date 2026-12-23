@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="432" height="448" viewBox="0 0 432 448" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="configuration-title configuration-desc" id="configuration-root">
+  <title id="configuration-title">两次回测的参数去向</title>
+  <desc id="configuration-desc">两次运行都读取项目参数，显式提供仓位后参数整组替换，策略再为缺失的标签取默认值。</desc>
+  <defs>
+      <style>#configuration-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #configuration-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #configuration-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#configuration-root .diagram-container { overflow-x: visible; }
+}
+      #configuration-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #configuration-root .headline { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #configuration-root .name { font-size: 16px; font-weight: 600; }
+      #configuration-root .code, #configuration-root .folio { font-family: 'Geist Mono', Menlo, Consolas, monospace; font-size: 12px; fill: #6b5636; }
+      #configuration-root .folio { letter-spacing: 0.08em; font-size: 11px; }
+      #configuration-root .caption { font-size: 13px; fill: #6b5636; font-weight: 500; }
+      #configuration-root .foot { font-size: 13px; fill: #6b5636; }
+      #configuration-root .accent { fill: #9e3325; }</style>
+    <marker id="configuration-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+    <marker id="configuration-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+    <marker id="configuration-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5ecd7" rx="8"/>
+  <text x="40" y="44" class="headline" text-anchor="start">两次回测的参数去向</text>
+  <text x="392" y="43" class="folio" text-anchor="end">LEAN CLI   /   02</text>
+  <line x1="40" y1="60" x2="392" y2="60" stroke="#c6b590"/>
+  <path d="M168 144 V156 Q168 164 160 164 H128 Q120 164 120 172 V184" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#configuration-arrow)"/>
+  <path d="M264 144 V156 Q264 164 272 164 H304 Q312 164 312 172 V184" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#configuration-arrow)"/>
+  <path d="M120 244 V284" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#configuration-arrow)"/>
+  <path d="M312 244 V284" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#configuration-arrow)"/>
+  <g>
+  <rect x="72" y="84" width="288" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="216" y="111" class="name" text-anchor="middle">Harbor/config.json</text>
+  <text x="216" y="131" class="code" text-anchor="middle">weight = 0.25  ·  label = october</text>
+  </g>
+  <g>
+  <rect x="40" y="184" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="203" class="name" text-anchor="middle">沿用项目参数</text>
+  <text x="120" y="221" class="code" text-anchor="middle">weight = 0.25</text>
+  <text x="120" y="236" class="code" text-anchor="middle">label = october</text>
+  </g>
+  <g>
+  <rect x="232" y="184" width="160" height="60" rx="6" fill="#f1dcca" stroke="#9e3325" stroke-width="1.6"/>
+  <text x="312" y="203" class="name accent" text-anchor="middle">整组替换</text>
+  <text x="312" y="221" class="code" text-anchor="middle">--parameter</text>
+  <text x="312" y="236" class="code" text-anchor="middle">weight 0.75</text>
+  </g>
+  <g>
+  <rect x="40" y="284" width="160" height="72" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="120" y="317" class="name" text-anchor="middle">仓位 0.25</text>
+  <text x="120" y="337" class="code" text-anchor="middle">label = october</text>
+  </g>
+  <g>
+  <rect x="232" y="284" width="160" height="72" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="312" y="317" class="name" text-anchor="middle">仓位 0.75</text>
+  <text x="312" y="337" class="code" text-anchor="middle">label = default</text>
+  </g>
+  <line x1="40" y1="388" x2="392" y2="388" stroke="#c6b590"/>
+  <text x="216" y="418" class="foot" text-anchor="middle">右侧的 default 来自策略中的回退值。</text>
+      </svg>

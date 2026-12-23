@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="432" height="504" viewBox="0 0 432 504" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="workspace-title workspace-desc" id="workspace-root">
+  <title id="workspace-title">原生回测的进程边界</title>
+  <desc id="workspace-desc">回测命令读取项目和工作区配置，NativeRunner 启动 LEAN，引擎读取行情并写出回测结果。</desc>
+  <defs>
+      <style>#workspace-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #workspace-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #workspace-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#workspace-root .diagram-container { overflow-x: visible; }
+}
+      #workspace-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #workspace-root .headline { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #workspace-root .name { font-size: 16px; font-weight: 600; }
+      #workspace-root .code, #workspace-root .folio { font-family: 'Geist Mono', Menlo, Consolas, monospace; font-size: 12px; fill: #6b5636; }
+      #workspace-root .folio { letter-spacing: 0.08em; font-size: 11px; }
+      #workspace-root .caption { font-size: 13px; fill: #6b5636; font-weight: 500; }
+      #workspace-root .foot { font-size: 13px; fill: #6b5636; }
+      #workspace-root .accent { fill: #9e3325; }</style>
+    <marker id="workspace-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+    <marker id="workspace-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+    <marker id="workspace-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5ecd7" rx="8"/>
+  <text x="40" y="44" class="headline" text-anchor="start">原生回测的进程边界</text>
+  <text x="392" y="43" class="folio" text-anchor="end">LEAN CLI   /   01</text>
+  <line x1="40" y1="60" x2="392" y2="60" stroke="#c6b590"/>
+  <path d="M108 144 V176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#workspace-arrow)"/>
+  <path d="M300 144 V176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#workspace-arrow)"/>
+  <path d="M216 236 V268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#workspace-arrow)"/>
+  <path d="M216 324 V372" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#workspace-arrow)"/>
+  <path d="M128 398 H156" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#workspace-arrow)"/>
+  <path d="M276 398 H304" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#workspace-arrow)"/>
+  <g>
+  <rect x="40" y="84" width="136" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="108" y="111" class="name" text-anchor="middle">终端命令</text>
+  <text x="108" y="131" class="code" text-anchor="middle">lean backtest</text>
+  </g>
+  <g>
+  <rect x="208" y="84" width="184" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="300" y="111" class="name" text-anchor="middle">工作区与项目</text>
+  <text x="300" y="131" class="code" text-anchor="middle">lean.json · config.json</text>
+  </g>
+  <g>
+  <rect x="40" y="176" width="352" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="216" y="203" class="name" text-anchor="middle">回测命令合成配置</text>
+  <text x="216" y="223" class="code" text-anchor="middle">backtest  /  LeanConfigManager</text>
+  </g>
+  <g>
+  <rect x="104" y="268" width="224" height="56" rx="6" fill="#f1dcca" stroke="#9e3325" stroke-width="1.6"/>
+  <text x="216" y="293" class="name accent" text-anchor="middle">启动子进程</text>
+  <text x="216" y="313" class="code" text-anchor="middle">NativeRunner.run</text>
+  </g>
+  <path d="M40 348 H196 M236 348 H392" stroke="#c6b590" stroke-dasharray="4,4"/>
+  <text x="40" y="338" class="code" text-anchor="start">Python CLI</text>
+  <text x="392" y="338" class="code" text-anchor="end">dotnet ↓</text>
+  <g>
+  <rect x="40" y="372" width="88" height="52" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="84" y="395" class="name" text-anchor="middle">行情</text>
+  <text x="84" y="415" class="code" text-anchor="middle">data/</text>
+  </g>
+  <g>
+  <rect x="156" y="372" width="120" height="52" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="216" y="395" class="name" text-anchor="middle">LEAN 引擎</text>
+  <text x="216" y="415" class="code" text-anchor="middle">on_data</text>
+  </g>
+  <g>
+  <rect x="304" y="372" width="88" height="52" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="348" y="395" class="name" text-anchor="middle">结果</text>
+  <text x="348" y="415" class="code" text-anchor="middle">ID.json</text>
+  </g>
+  <line x1="40" y1="444" x2="392" y2="444" stroke="#c6b590"/>
+  <text x="216" y="474" class="foot" text-anchor="middle">CLI 准备本次运行，LEAN 推进策略的模拟时钟。</text>
+      </svg>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="432" height="508" viewBox="0 0 432 508" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="live-title live-desc" id="live-root">
+  <title id="live-title">停止命令的往返</title>
+  <desc id="live-desc">终端发布命令文件，引擎读取后按正文中的 Id 写回结果，终端轮询文件并解析回执。</desc>
+  <defs>
+      <style>#live-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #live-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #live-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#live-root .diagram-container { overflow-x: visible; }
+}
+      #live-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #live-root .headline { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #live-root .name { font-size: 16px; font-weight: 600; }
+      #live-root .code, #live-root .folio { font-family: 'Geist Mono', Menlo, Consolas, monospace; font-size: 12px; fill: #6b5636; }
+      #live-root .folio { letter-spacing: 0.08em; font-size: 11px; }
+      #live-root .caption { font-size: 13px; fill: #6b5636; font-weight: 500; }
+      #live-root .foot { font-size: 13px; fill: #6b5636; }
+      #live-root .accent { fill: #9e3325; }</style>
+    <marker id="live-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+    <marker id="live-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+    <marker id="live-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5ecd7" rx="8"/>
+  <text x="40" y="44" class="headline" text-anchor="start">停止命令的往返</text>
+  <text x="392" y="43" class="folio" text-anchor="end">LEAN CLI   /   06</text>
+  <line x1="40" y1="60" x2="392" y2="60" stroke="#c6b590"/>
+  <line x1="88" y1="144" x2="88" y2="424" stroke="#6b5636" stroke-dasharray="4,4"/>
+  <line x1="216" y1="144" x2="216" y2="424" stroke="#6b5636" stroke-dasharray="4,4"/>
+  <line x1="344" y1="144" x2="344" y2="424" stroke="#6b5636" stroke-dasharray="4,4"/>
+  <path d="M88 188 H216" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#live-arrow)"/>
+  <rect x="96" y="160" width="112" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="152" y="174" class="caption" text-anchor="middle">发布命令 c3d4</text>
+  <path d="M344 232 H216" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#live-arrow)"/>
+  <rect x="224" y="204" width="112" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="280" y="218" class="caption" text-anchor="middle">读取命令</text>
+  <path d="M216 276 H344" fill="none" stroke="#6b5636" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#live-arrow)"/>
+  <rect x="224" y="248" width="112" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="280" y="262" class="caption" text-anchor="middle">Id = a1b2</text>
+  <path d="M344 320 H216" fill="none" stroke="#9e3325" stroke-width="1.4" marker-end="url(#live-arrow-accent)"/>
+  <rect x="224" y="292" width="112" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="280" y="306" class="caption" text-anchor="middle">写回结果 a1b2</text>
+  <path d="M88 364 H216" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#live-arrow)"/>
+  <rect x="96" y="336" width="112" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="152" y="350" class="caption" text-anchor="middle">查询结果 a1b2</text>
+  <path d="M216 408 H88" fill="none" stroke="#6b5636" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#live-arrow)"/>
+  <rect x="96" y="380" width="112" height="20" rx="2" fill="#f5ecd7" stroke="none" stroke-width="1"/>
+  <text x="152" y="394" class="caption" text-anchor="middle">success</text>
+  <g>
+  <rect x="40" y="84" width="96" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="88" y="111" class="name" text-anchor="middle">终端 B</text>
+  <text x="88" y="131" class="code" text-anchor="middle">live stop</text>
+  </g>
+  <g>
+  <rect x="168" y="84" width="96" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+  <text x="216" y="111" class="name" text-anchor="middle">工作目录</text>
+  <text x="216" y="131" class="code" text-anchor="middle">.native/</text>
+  </g>
+  <g>
+  <rect x="296" y="84" width="96" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+  <text x="344" y="111" class="name" text-anchor="middle">引擎</text>
+  <text x="344" y="131" class="code" text-anchor="middle">LEAN</text>
+  </g>
+  <line x1="40" y1="448" x2="392" y2="448" stroke="#c6b590"/>
+  <text x="216" y="478" class="foot" text-anchor="middle">文件后缀 c3d4 用于写入，消息 ID a1b2 用于配对。</text>
+      </svg>
