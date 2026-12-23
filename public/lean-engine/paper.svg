@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="448" height="500" viewBox="0 0 448 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="paper-title paper-desc" id="paper-root">
+        <title id="paper-title">模拟交易里的三组配置</title>
+        <desc id="paper-desc">实时引擎独立选择时间、行情和交易组件，模拟券商复用回测撮合，默认行情队列只提供占位实现。</desc>
+        <defs>
+      <style>#paper-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #paper-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #paper-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#paper-root .diagram-container { overflow-x: visible; }
+}
+      #paper-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #paper-root .title { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #paper-root .name { font-size: 16px; font-weight: 600; }
+      #paper-root .code, #paper-root .folio { font: 12px 'Geist Mono', Menlo, Consolas, monospace; fill: #6b5636; }
+      #paper-root .folio { font-size: 11px; letter-spacing: 0.08em; }
+      #paper-root .note { font-size: 14px; fill: #6b5636; }
+      #paper-root .label { font-size: 13px; font-weight: 500; }
+      #paper-root .value { font: 600 16px 'Geist Mono', Menlo, Consolas, monospace; }
+      #paper-root .focus { fill: #9e3325; }</style>
+          <marker id="paper-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+          <marker id="paper-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+          <marker id="paper-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+        </defs>
+        <rect width="100%" height="100%" rx="8" fill="#f5ecd7"/>
+        <text x="40" y="44" class="title" text-anchor="start">模拟交易里的三组配置</text>
+        <text x="408" y="43" class="folio" text-anchor="end">LEAN  /  08</text>
+        <line x1="40" y1="60" x2="408" y2="60" stroke="#c6b590"/>
+        <path d="M 208 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#paper-arrow)"/>
+        <path d="M 84 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#paper-arrow)"/>
+        <path d="M 348 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#paper-arrow)"/>
+        <path d="M 208 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#paper-arrow)"/>
+        <path d="M 348 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#paper-arrow)"/>
+        <path d="M 84 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#paper-arrow)"/>
+        <path d="M 348 328 V 360" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#paper-arrow)"/>
+        <g>
+<rect x="40" y="84" width="368" height="60" rx="6" fill="#f6dfcc" stroke="#9e3325" stroke-width="1.6"/>
+<text x="224" y="111" class="name focus" text-anchor="middle">实时模拟环境</text>
+<text x="224" y="131" class="code" text-anchor="middle">environment = live-paper</text>
+</g>
+        <g>
+<rect x="40" y="176" width="88" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="84" y="211" class="name" text-anchor="middle">时钟</text>
+</g>
+        <g>
+<rect x="152" y="176" width="112" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="208" y="211" class="name" text-anchor="middle">行情</text>
+</g>
+        <g>
+<rect x="288" y="176" width="120" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="348" y="211" class="name" text-anchor="middle">交易</text>
+</g>
+        <g>
+<rect x="40" y="268" width="88" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="84" y="295" class="name" text-anchor="middle">当前时间</text>
+<text x="84" y="315" class="code" text-anchor="middle">UTC now</text>
+</g>
+        <g>
+<rect x="152" y="268" width="112" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="208" y="295" class="name" text-anchor="middle">占位队列</text>
+<text x="208" y="315" class="code" text-anchor="middle">LiveDataQueue</text>
+</g>
+        <g>
+<rect x="288" y="268" width="120" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="348" y="295" class="name" text-anchor="middle">模拟券商</text>
+<text x="348" y="315" class="code" text-anchor="middle">PaperBrokerage</text>
+</g>
+        <g>
+<rect x="40" y="360" width="368" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="224" y="387" class="name" text-anchor="middle">模拟交易处理器</text>
+<text x="224" y="407" class="code" text-anchor="middle">BacktestingTransactionHandler</text>
+</g>
+        <line x1="40" y1="440" x2="408" y2="440" stroke="#c6b590"/>
+        <text x="224" y="472" class="note" text-anchor="middle">实时模式沿用模拟撮合，默认行情队列仅占位。</text>
+      </svg>

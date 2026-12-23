@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="448" height="500" viewBox="0 0 448 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="launcher-title launcher-desc" id="launcher-root">
+        <title id="launcher-title">从进程启动到策略回调</title>
+        <desc id="launcher-desc">Launcher 合并配置，系统组件提供作业，算法组件负责装配，Engine 交给 AlgorithmManager 推进时间。</desc>
+        <defs>
+      <style>#launcher-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #launcher-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #launcher-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#launcher-root .diagram-container { overflow-x: visible; }
+}
+      #launcher-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #launcher-root .title { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #launcher-root .name { font-size: 16px; font-weight: 600; }
+      #launcher-root .code, #launcher-root .folio { font: 12px 'Geist Mono', Menlo, Consolas, monospace; fill: #6b5636; }
+      #launcher-root .folio { font-size: 11px; letter-spacing: 0.08em; }
+      #launcher-root .note { font-size: 14px; fill: #6b5636; }
+      #launcher-root .label { font-size: 13px; font-weight: 500; }
+      #launcher-root .value { font: 600 16px 'Geist Mono', Menlo, Consolas, monospace; }
+      #launcher-root .focus { fill: #9e3325; }</style>
+          <marker id="launcher-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+          <marker id="launcher-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+          <marker id="launcher-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+        </defs>
+        <rect width="100%" height="100%" rx="8" fill="#f5ecd7"/>
+        <text x="40" y="44" class="title" text-anchor="start">从进程启动到策略回调</text>
+        <text x="408" y="43" class="folio" text-anchor="end">LEAN  /  02</text>
+        <line x1="40" y1="60" x2="408" y2="60" stroke="#c6b590"/>
+        <path d="M 120 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#launcher-arrow)"/>
+        <path d="M 328 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#launcher-arrow)"/>
+        <path d="M 120 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#launcher-arrow)"/>
+        <path d="M 328 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#launcher-arrow)"/>
+        <path d="M 200 390 H 248" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#launcher-arrow)"/>
+        <path d="M 120 328 V 360" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#launcher-arrow)"/>
+        <g>
+<rect x="40" y="84" width="368" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="224" y="111" class="name" text-anchor="middle">启动与配置合并</text>
+<text x="224" y="131" class="code" text-anchor="middle">Launcher · config.json + argv</text>
+</g>
+        <g>
+<rect x="40" y="176" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="120" y="203" class="name" text-anchor="middle">系统组件取作业</text>
+<text x="120" y="223" class="code" text-anchor="middle">JobQueue.NextJob</text>
+</g>
+        <g>
+<rect x="248" y="176" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="328" y="203" class="name" text-anchor="middle">装配算法组件</text>
+<text x="328" y="223" class="code" text-anchor="middle">Composer</text>
+</g>
+        <g>
+<rect x="40" y="268" width="368" height="60" rx="6" fill="#f6dfcc" stroke="#9e3325" stroke-width="1.6"/>
+<text x="224" y="295" class="name focus" text-anchor="middle">创建策略并注入参数</text>
+<text x="224" y="315" class="code" text-anchor="middle">Engine.Run · SetParameters</text>
+</g>
+        <g>
+<rect x="40" y="360" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="120" y="387" class="name" text-anchor="middle">策略初始化</text>
+<text x="120" y="407" class="code" text-anchor="middle">Initialize</text>
+</g>
+        <g>
+<rect x="248" y="360" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="328" y="387" class="name" text-anchor="middle">推进时间片</text>
+<text x="328" y="407" class="code" text-anchor="middle">AlgorithmManager.Run</text>
+</g>
+        <line x1="40" y1="440" x2="408" y2="440" stroke="#c6b590"/>
+        <text x="224" y="472" class="note" text-anchor="middle">作业携带参数，初始化时策略就能读取 size。</text>
+      </svg>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="448" height="568" viewBox="0 0 448 568" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="orders-title orders-desc" id="orders-root">
+        <title id="orders-title">同步市价单的回调顺序</title>
+        <desc id="orders-desc">策略发出市价单，交易处理器把订单交给模拟券商，先回报提交，扫描后回报成交，更新账本并通知策略。</desc>
+        <defs>
+      <style>#orders-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #orders-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #orders-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#orders-root .diagram-container { overflow-x: visible; }
+}
+      #orders-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #orders-root .title { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #orders-root .name { font-size: 16px; font-weight: 600; }
+      #orders-root .code, #orders-root .folio { font: 12px 'Geist Mono', Menlo, Consolas, monospace; fill: #6b5636; }
+      #orders-root .folio { font-size: 11px; letter-spacing: 0.08em; }
+      #orders-root .note { font-size: 14px; fill: #6b5636; }
+      #orders-root .label { font-size: 13px; font-weight: 500; }
+      #orders-root .value { font: 600 16px 'Geist Mono', Menlo, Consolas, monospace; }
+      #orders-root .focus { fill: #9e3325; }</style>
+          <marker id="orders-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+          <marker id="orders-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+          <marker id="orders-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+        </defs>
+        <rect width="100%" height="100%" rx="8" fill="#f5ecd7"/>
+        <text x="40" y="44" class="title" text-anchor="start">同步市价单的回调顺序</text>
+        <text x="408" y="43" class="folio" text-anchor="end">LEAN  /  05</text>
+        <line x1="40" y1="60" x2="408" y2="60" stroke="#c6b590"/>
+        <line x1="92" y1="140" x2="92" y2="488" stroke="#958267" stroke-dasharray="3,4"/>
+        <line x1="224" y1="140" x2="224" y2="488" stroke="#958267" stroke-dasharray="3,4"/>
+        <line x1="356" y1="140" x2="356" y2="488" stroke="#958267" stroke-dasharray="3,4"/>
+        <rect x="88" y="160" width="8" height="320" fill="#eaddc0" stroke="#6b5636" stroke-width="0.8"/>
+        <rect x="220" y="184" width="8" height="280" fill="#eaddc0" stroke="#6b5636" stroke-width="0.8"/>
+        <rect x="352" y="224" width="8" height="52" fill="#eaddc0" stroke="#6b5636" stroke-width="0.8"/>
+        <rect x="352" y="344" width="8" height="52" fill="#eaddc0" stroke="#6b5636" stroke-width="0.8"/>
+        <path d="M 96 184 H 220" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#orders-arrow)"/>
+        <rect x="104" y="156" width="108" height="20" fill="#f5ecd7"/>
+        <text x="158" y="171" class="label" text-anchor="middle">市价买入 10 股</text>
+        <path d="M 228 224 H 352" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#orders-arrow)"/>
+        <rect x="236" y="196" width="108" height="20" fill="#f5ecd7"/>
+        <text x="290" y="211" class="label" text-anchor="middle">提交委托</text>
+        <path d="M 352 264 H 228" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#orders-arrow)"/>
+        <rect x="236" y="236" width="108" height="20" fill="#f5ecd7"/>
+        <text x="290" y="251" class="label" text-anchor="middle">已接受委托</text>
+        <path d="M 220 304 H 96" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#orders-arrow)"/>
+        <rect x="104" y="276" width="108" height="20" fill="#f5ecd7"/>
+        <text x="158" y="291" class="label" text-anchor="middle">回调 Submitted</text>
+        <path d="M 228 344 H 352" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#orders-arrow)"/>
+        <rect x="236" y="316" width="108" height="20" fill="#f5ecd7"/>
+        <text x="290" y="331" class="label" text-anchor="middle">扫描待成交单</text>
+        <path d="M 352 384 H 228" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#orders-arrow)"/>
+        <rect x="236" y="356" width="108" height="20" fill="#f5ecd7"/>
+        <text x="290" y="371" class="label" text-anchor="middle">成交 10 × 167.45</text>
+        <path d="M 220 424 H 96" fill="none" stroke="#9e3325" stroke-width="1.4" marker-end="url(#orders-arrow-accent)"/>
+        <rect x="104" y="396" width="108" height="20" fill="#f5ecd7"/>
+        <text x="158" y="411" class="label focus" text-anchor="middle">回调 Filled</text>
+        <path d="M 220 464 H 96" fill="none" stroke="#6b5636" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#orders-arrow)"/>
+        <rect x="104" y="436" width="108" height="20" fill="#f5ecd7"/>
+        <text x="158" y="451" class="label" text-anchor="middle">返回票据</text>
+        <g>
+<rect x="40" y="84" width="104" height="56" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="92" y="117" class="name" text-anchor="middle">策略</text>
+</g>
+        <g>
+<rect x="172" y="84" width="104" height="56" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="224" y="117" class="name" text-anchor="middle">交易处理器</text>
+</g>
+        <g>
+<rect x="304" y="84" width="104" height="56" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="356" y="117" class="name" text-anchor="middle">模拟券商</text>
+</g>
+        <line x1="40" y1="508" x2="408" y2="508" stroke="#c6b590"/>
+        <text x="224" y="540" class="note" text-anchor="middle">持仓先入账，策略收到成交回调后才拿到票据。</text>
+      </svg>

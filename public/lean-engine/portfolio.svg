@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="448" height="500" viewBox="0 0 448 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="portfolio-title portfolio-desc" id="portfolio-root">
+        <title id="portfolio-title">从成交价算到收盘净值</title>
+        <desc id="portfolio-desc">十股 SPY 以 167.45 美元成交，扣费后现金为 98324.50，收盘持仓市值为 1674.20，两者相加得到 99998.70。</desc>
+        <defs>
+      <style>#portfolio-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #portfolio-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #portfolio-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#portfolio-root .diagram-container { overflow-x: visible; }
+}
+      #portfolio-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #portfolio-root .title { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #portfolio-root .name { font-size: 16px; font-weight: 600; }
+      #portfolio-root .code, #portfolio-root .folio { font: 12px 'Geist Mono', Menlo, Consolas, monospace; fill: #6b5636; }
+      #portfolio-root .folio { font-size: 11px; letter-spacing: 0.08em; }
+      #portfolio-root .note { font-size: 14px; fill: #6b5636; }
+      #portfolio-root .label { font-size: 13px; font-weight: 500; }
+      #portfolio-root .value { font: 600 16px 'Geist Mono', Menlo, Consolas, monospace; }
+      #portfolio-root .focus { fill: #9e3325; }</style>
+          <marker id="portfolio-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+          <marker id="portfolio-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+          <marker id="portfolio-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+        </defs>
+        <rect width="100%" height="100%" rx="8" fill="#f5ecd7"/>
+        <text x="40" y="44" class="title" text-anchor="start">从成交价算到收盘净值</text>
+        <text x="408" y="43" class="folio" text-anchor="end">LEAN  /  06</text>
+        <line x1="40" y1="60" x2="408" y2="60" stroke="#c6b590"/>
+        <path d="M 120 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#portfolio-arrow)"/>
+        <path d="M 328 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#portfolio-arrow)"/>
+        <path d="M 120 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#portfolio-arrow)"/>
+        <path d="M 328 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#portfolio-arrow)"/>
+        <path d="M 120 328 V 360" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#portfolio-arrow)"/>
+        <path d="M 328 328 V 360" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#portfolio-arrow)"/>
+        <g>
+<rect x="40" y="84" width="368" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="224" y="111" class="name" text-anchor="middle">09:31　买入十股 SPY</text>
+<text x="224" y="131" class="code" text-anchor="middle">10 × 167.45 = 1,674.50 USD</text>
+</g>
+        <g>
+<rect x="40" y="176" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="120" y="203" class="name" text-anchor="middle">扣除股款和费用</text>
+<text x="120" y="223" class="code" text-anchor="middle">−1,674.50 − 1.00</text>
+</g>
+        <g>
+<rect x="248" y="176" width="160" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="328" y="203" class="name" text-anchor="middle">按收盘价计值</text>
+<text x="328" y="223" class="code" text-anchor="middle">10 × 167.42</text>
+</g>
+        <g>
+<rect x="40" y="268" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="120" y="295" class="name" text-anchor="middle">账户现金</text>
+<text x="120" y="315" class="code" text-anchor="middle">98,324.50 USD</text>
+</g>
+        <g>
+<rect x="248" y="268" width="160" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="328" y="295" class="name" text-anchor="middle">持仓市值</text>
+<text x="328" y="315" class="code" text-anchor="middle">1,674.20 USD</text>
+</g>
+        <g>
+<rect x="40" y="360" width="368" height="60" rx="6" fill="#f6dfcc" stroke="#9e3325" stroke-width="1.6"/>
+<text x="224" y="387" class="name focus" text-anchor="middle">16:00　账户净值</text>
+<text x="224" y="407" class="code" text-anchor="middle">98,324.50 + 1,674.20 = 99,998.70 USD</text>
+</g>
+        <line x1="40" y1="440" x2="408" y2="440" stroke="#c6b590"/>
+        <text x="224" y="472" class="note" text-anchor="middle">净值减少 1.30 美元，其中手续费为 1.00 美元。</text>
+      </svg>

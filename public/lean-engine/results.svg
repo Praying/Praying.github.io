@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="448" height="500" viewBox="0 0 448 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="results-title results-desc" id="results-root">
+        <title id="results-title">回测结束后，报告读哪份文件</title>
+        <desc id="results-desc">回测结果处理器分开保存订单事件、完整结果和摘要，报告程序以完整结果生成 HTML。</desc>
+        <defs>
+      <style>#results-root { --color-paper:   #f5ecd7;
+      --color-ink:     #3a2c18;
+      --color-muted:   #6b5636;
+      --color-accent:  #9e3325;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #results-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #results-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#results-root .diagram-container { overflow-x: visible; }
+}
+      #results-root text { font-family: 'Geist', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif; fill: #3a2c18; }
+      #results-root .title { font: 600 18px 'Noto Serif SC', 'Songti SC', 'STSong', serif; }
+      #results-root .name { font-size: 16px; font-weight: 600; }
+      #results-root .code, #results-root .folio { font: 12px 'Geist Mono', Menlo, Consolas, monospace; fill: #6b5636; }
+      #results-root .folio { font-size: 11px; letter-spacing: 0.08em; }
+      #results-root .note { font-size: 14px; fill: #6b5636; }
+      #results-root .label { font-size: 13px; font-weight: 500; }
+      #results-root .value { font: 600 16px 'Geist Mono', Menlo, Consolas, monospace; }
+      #results-root .focus { fill: #9e3325; }</style>
+          <marker id="results-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b5636"/></marker>
+          <marker id="results-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9e3325"/></marker>
+          <marker id="results-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+        </defs>
+        <rect width="100%" height="100%" rx="8" fill="#f5ecd7"/>
+        <text x="40" y="44" class="title" text-anchor="start">回测结束后，报告读哪份文件</text>
+        <text x="408" y="43" class="folio" text-anchor="end">LEAN  /  07</text>
+        <line x1="40" y1="60" x2="408" y2="60" stroke="#c6b590"/>
+        <path d="M 96 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#results-arrow)"/>
+        <path d="M 224 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#results-arrow)"/>
+        <path d="M 352 144 V 176" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#results-arrow)"/>
+        <path d="M 224 236 V 268" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#results-arrow)"/>
+        <path d="M 224 328 V 360" fill="none" stroke="#6b5636" stroke-width="1.4" marker-end="url(#results-arrow)"/>
+        <g>
+<rect x="40" y="84" width="368" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="224" y="111" class="name" text-anchor="middle">回测结果处理器</text>
+<text x="224" y="131" class="code" text-anchor="middle">BacktestingResultHandler</text>
+</g>
+        <g>
+<rect x="40" y="176" width="112" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="96" y="203" class="name" text-anchor="middle">订单事件</text>
+<text x="96" y="223" class="code" text-anchor="middle">order-events</text>
+</g>
+        <g>
+<rect x="176" y="176" width="96" height="60" rx="6" fill="#f6dfcc" stroke="#9e3325" stroke-width="1.6"/>
+<text x="224" y="203" class="name focus" text-anchor="middle">完整结果</text>
+<text x="224" y="223" class="code" text-anchor="middle">spy.json</text>
+</g>
+        <g>
+<rect x="296" y="176" width="112" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="352" y="203" class="name" text-anchor="middle">结果摘要</text>
+<text x="352" y="223" class="code" text-anchor="middle">summary</text>
+</g>
+        <g>
+<rect x="104" y="268" width="240" height="60" rx="6" fill="#fcf7ea" stroke="#6b5636" stroke-width="1"/>
+<text x="224" y="295" class="name" text-anchor="middle">读取结果并绘图</text>
+<text x="224" y="315" class="code" text-anchor="middle">QuantConnect.Report</text>
+</g>
+        <g>
+<rect x="104" y="360" width="240" height="60" rx="6" fill="#eaddc0" stroke="#6b5636" stroke-width="1"/>
+<text x="224" y="387" class="name" text-anchor="middle">浏览器打开报告</text>
+<text x="224" y="407" class="code" text-anchor="middle">week/report.html</text>
+</g>
+        <line x1="40" y1="440" x2="408" y2="440" stroke="#c6b590"/>
+        <text x="224" y="472" class="note" text-anchor="middle">主文件保存图表、订单和统计，事件流水单独写出。</text>
+      </svg>
